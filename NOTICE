@@ -1,0 +1,27 @@
+Open Org
+Copyright © 2026 rollitinno (individual author and licensor / 個人作者及授權人)
+License for Open Org's original software: GNU AGPL version 3 only.
+See LICENSE for the complete license, including the warranty disclaimer.
+Official repository / 官方原始碼倉庫: https://github.com/rollitinno/openorg
+Contact: rollitinno@gmail.com
+
+Additional terms for the original user interface under AGPL sections 7(b) and 7(c)
+
+For the material in worker/public/index.html bearing the reference to this
+NOTICE, preserve the attribution “Open Org · rollitinno” in that material
+or in the Appropriate Legal Notices displayed by a work containing it.
+The original footer uses “Powered by Open Org · rollitinno”. A readily
+accessible About or legal notices screen may display the credit instead.
+Do not misrepresent the origin of that material. Modifiers may identify
+their own contributions and independent service providers may use their
+own brands. This term does not apply to third-party materials.
+
+適用於原創介面的 AGPL 第 7(b)、7(c) 條附加條款
+
+針對在 worker/public/index.html 中指向本 NOTICE 的內容，請在該內容或含有
+該內容之作品所顯示的適當法律聲明中保留「Open Org · rollitinno」署名。
+官方介面採用「Powered by Open Org · rollitinno」頁尾，也可改放在容易找到的
+「關於」或法律聲明頁。不得不實標示該內容的來源。修改者可標明自己的貢獻，
+獨立服務商可使用自己的品牌。此條款適用範圍不含第三方素材。
+
+Brand guidelines / 品牌使用規範：TRADEMARK.md · TRADEMARK.en.md
